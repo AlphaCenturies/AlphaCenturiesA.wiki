@@ -6,6 +6,5 @@ Welcome to the AlphaCenturiesA wiki!
 
 
 
-[bus transit](http://stackoverflow.com/questions/15315347/google-maps-api-to-get-bus-route)
 
-[bus trainsit](http://www.geocodezip.com/v3_GoogleEx_directions-travel-modesD.html?mode=transit&waypt=n)
+https://www.youtube.com/watch?v=rVmxXpI28zU
