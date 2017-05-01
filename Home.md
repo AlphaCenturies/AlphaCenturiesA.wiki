@@ -33,3 +33,9 @@ https://github.com/sebk/GoogleDirections
 https://github.com/iamamused/iOS-DirectionKit
 https://github.com/marciniwanicki/OCGoogleDirectionsAPI
 and many others...
+
+
+You'll need to call the Place Search with the type set to bus_station to limit the return to that specific type. The response will return results with their details that you can use to set the Markers.
+(get bus station)
+
+
