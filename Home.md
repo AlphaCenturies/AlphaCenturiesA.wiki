@@ -22,3 +22,14 @@ Call another traffic provider's REST API and overlay on top of the native iOS ma
 http://www.mapquestapi.com/traffic/
 
 http://developer.yahoo.com/traffic/rest/V1/index.html
+
+
+Unlike Apple's MapKit, the Google Maps SDK for iOS does not natively include a way to perform route calculations.
+
+Instead, you need to use the Google Directions API: https://developers.google.com/maps/documentation/directions/. It is an HTTP-only API, and Google does not provide any SDK as of today, but you can easily write your own wrapper yourself, or choose one of the many options available on Github:
+
+https://github.com/sudeepjaiswal/GoogleDirections
+https://github.com/sebk/GoogleDirections
+https://github.com/iamamused/iOS-DirectionKit
+https://github.com/marciniwanicki/OCGoogleDirectionsAPI
+and many others...
