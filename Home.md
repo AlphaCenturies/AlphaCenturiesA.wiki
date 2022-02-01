@@ -28,7 +28,7 @@ Unlike Apple's MapKit, the Google Maps SDK for iOS does not natively include a w
 
 Instead, you need to use the Google Directions API: https://developers.google.com/maps/documentation/directions/. It is an HTTP-only API, and Google does not provide any SDK as of today, but you can easily write your own wrapper yourself, or choose one of the many options available on Github:
 
-https://github.com/sudeepjaiswal/GoogleDirections
+https://github.com/sdpjswl/ASJGooglePlaces (ASJDirectionsAPI)
 https://github.com/sebk/GoogleDirections
 https://github.com/iamamused/iOS-DirectionKit
 https://github.com/marciniwanicki/OCGoogleDirectionsAPI
